@@ -1,0 +1,20 @@
+{
+  "name": "devthreads_api",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/xpcrts/DevThreads.git"
+  },
+  "author": "Chanrithisak Phok",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/xpcrts/DevThreads/issues"
+  },
+  "homepage": "https://github.com/xpcrts/DevThreads#readme",
+  "description": ""
+}
